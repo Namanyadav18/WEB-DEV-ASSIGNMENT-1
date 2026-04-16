@@ -43,7 +43,7 @@ dynamic-to-do-list-app/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/naman/dynamic-to-do-list-app.git
+git clone https://github.com/namanyadav18/dynamic-to-do-list-app.git
 ```
 
 ### 2️⃣ Navigate to the project
